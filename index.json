@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "title": {
+    "en": "icekale DSH plugins",
+    "zh": "icekale 的 DSH 插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-inbox-sidebar",
+      "title": {
+        "en": "Inbox sidebar",
+        "zh": "收件箱侧边栏"
+      },
+      "description": {
+        "en": "Replaces the sidebar session list with a flat inbox: Pinned, Working, Active, Settled and Snoozed, with pinning, settling, snoozing, grouping, message search and a completion chime.",
+        "zh": "用扁平收件箱替换侧栏的会话列表：已固定、进行中、活跃、已沉降、已稍后提醒，支持置顶、沉降、稍后提醒、分组、消息搜索和完成提示音。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDM2IDM2IiBmaWxsPSJub25lIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iaW5ib3gtc2lkZWJhci1zdHJva2UiIHgxPSI4IiB5MT0iOSIgeDI9IjI4IiB5Mj0iMjciIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj4KICAgICAgPHN0b3Agc3RvcC1jb2xvcj0iIzY3QzdGRSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMzRjc3RDgiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHg9IjcuNSIgeT0iOS41IiB3aWR0aD0iMjEiIGhlaWdodD0iMTciIHJ4PSIzLjUiIHN0cm9rZT0idXJsKCNpbmJveC1zaWRlYmFyLXN0cm9rZSkiIHN0cm9rZS13aWR0aD0iMi40Ii8+CiAgPHBhdGggZD0iTTcuNSAxOC41SDEzLjVDMTMuNSAyMSAxNS41IDIyLjggMTggMjIuOEMyMC41IDIyLjggMjIuNSAyMSAyMi41IDE4LjVIMjguNSIgc3Ryb2tlPSJ1cmwoI2luYm94LXNpZGViYXItc3Ryb2tlKSIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K",
+      "author": "icekale",
+      "homepage": "https://github.com/icekale/dsh-inbox-sidebar#readme",
+      "repository": {
+        "url": "https://github.com/icekale/dsh-inbox-sidebar"
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798272523,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/icekale/dsh-inbox-sidebar",
+            "commit": "f915fe925cc67cee6e667f2f0db1a133b3a47a12"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
